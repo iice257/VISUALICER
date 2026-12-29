@@ -17,7 +17,8 @@ export function VisualizerClient() {
       className="visualizer-shell"
       src="/visualizer.html"
       title="VISUALICER lyric and audio visualizer"
-      allow="autoplay"
+      allow="autoplay; fullscreen"
+      allowFullScreen
       onLoad={connectAppRoutes}
     />
   )
